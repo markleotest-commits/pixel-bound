@@ -1,0 +1,42 @@
+{
+ "tile_grass_rich_x4": {
+  "file": "custom/tile_grass_rich_x4.png",
+  "size": [
+   128,
+   128
+  ],
+  "ppu": 16
+ },
+ "tile_cobble_a_x4": {
+  "file": "custom/tile_cobble_a_x4.png",
+  "size": [
+   128,
+   128
+  ],
+  "ppu": 16
+ },
+ "tile_cobble_b_x4": {
+  "file": "custom/tile_cobble_b_x4.png",
+  "size": [
+   128,
+   128
+  ],
+  "ppu": 16
+ },
+ "tile_plaza_x4": {
+  "file": "custom/tile_plaza_x4.png",
+  "size": [
+   128,
+   128
+  ],
+  "ppu": 16
+ },
+ "tile_grass_x4": {
+  "file": "custom/tile_grass_x4.png",
+  "size": [
+   128,
+   128
+  ],
+  "ppu": 16
+ }
+}

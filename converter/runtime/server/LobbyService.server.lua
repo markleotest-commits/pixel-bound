@@ -73,7 +73,21 @@ end
 
 local function flat(name, cx, cz, w, d, top, color, tile, tint)
 	local p = part(name, Vector3.new(w, 0.2, d), CFrame.new(cx, top - 0.1, cz), color, 0, false)
-	tileFace(p, Enum.NormalId.Top, tile, tint)
+	-- ground is an opaque Texture (not a SurfaceGui) so sprite cards always draw on top of it
+	local image = RoomBuilder.imageOf(tile .. "_x4")
+	local s = Sprites[tile]
+	if image and s and s.size then
+		p.Color = Color3.new(1, 1, 1)
+		local tx = Instance.new("Texture")
+		tx.Texture = image
+		tx.Face = Enum.NormalId.Top
+		tx.StudsPerTileU = s.size[1] * PX
+		tx.StudsPerTileV = s.size[2] * PX
+		tx.Color3 = tint or Color3.new(1, 1, 1)
+		tx.Parent = p
+	else
+		tileFace(p, Enum.NormalId.Top, tile, tint)
+	end
 	return p
 end
 
@@ -207,12 +221,12 @@ floor.CanQuery = true
 flat("Grass", 0, 0, E * 2, E * 2, 0, Color3.fromRGB(86, 120, 70), "tile_grass_rich", Color3.fromRGB(205, 215, 190))
 flat("Courtyard", 0, 0, R * 2, R * 2, 0.04, Color3.fromRGB(120, 140, 90), "tile_grass_rich", Color3.fromRGB(205, 215, 190))
 local rw, rr = L.roadW, L.ring
-flat("RoadNS", 0, 0, rw, R * 2, 0.09, Color3.fromRGB(128, 126, 120), "tile_cobble_a")
-flat("RoadEW", 0, 0, R * 2, rw, 0.10, Color3.fromRGB(128, 126, 120), "tile_cobble_a")
+flat("RoadNS", 0, 0, rw, R * 2, 0.09, Color3.fromRGB(128, 126, 120), "tile_cobble_a", Color3.fromRGB(150, 150, 168))
+flat("RoadEW", 0, 0, R * 2, rw, 0.10, Color3.fromRGB(128, 126, 120), "tile_cobble_a", Color3.fromRGB(150, 150, 168))
 local rs = (rr + L.ringW / 2) * 2
 for _, s in ipairs({ -1, 1 }) do
-	flat("RingZ", 0, s * rr, rs, L.ringW, 0.07, Color3.fromRGB(128, 126, 120), "tile_cobble_b")
-	flat("RingX", s * rr, 0, L.ringW, rs, 0.06, Color3.fromRGB(128, 126, 120), "tile_cobble_b")
+	flat("RingZ", 0, s * rr, rs, L.ringW, 0.07, Color3.fromRGB(128, 126, 120), "tile_cobble_b", Color3.fromRGB(150, 150, 168))
+	flat("RingX", s * rr, 0, L.ringW, rs, 0.06, Color3.fromRGB(128, 126, 120), "tile_cobble_b", Color3.fromRGB(150, 150, 168))
 end
 flat("Plaza", 0, 0, L.plaza * 2, L.plaza * 2, 0.16, Color3.fromRGB(176, 170, 156), "tile_plaza")
 -- curbs along the main roads

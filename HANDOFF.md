@@ -98,3 +98,9 @@ Only SoulKnightRBX.rbxl is touched in Studio. `~/.claude.json` has the `Roblox_S
 - Gem Trader now uses the merchant sprite (mystery sprite was 3x oversized).
 - Sprite lighting: SurfaceGui LightInfluence 0.75 on sprite cards.
 - Bug tester (partial) open items: buffers make some corner houses reachable only from 9 studs out; market stalls have no door part (fine); west stalls stand on grass beside the road; reddish strip on W road edge near (-99,13) unconfirmed.
+
+
+## Ground rendering fix (important)
+- Sprite cards (T=0.93 SurfaceGui parts) were drawn UNDER ground/road SurfaceGuis depending on distance sort. Fix: ground (`flat()` in LobbyService) is now an opaque `Texture` on the part using 4x nearest-upscaled tiles (`*_x4`, made by converter/make_ground4.py, ids in asset_ids.json). AlwaysOnTop and ZOffset did NOT help; opaque ground did.
+- Roads tinted (150,150,168) so lit cobble stays grey.
+- Still open: mounts near stables, full playtest of every building/corner house, buffers blocking some corner houses.

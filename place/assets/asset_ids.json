@@ -254,5 +254,10 @@
 "tile_moss_stone": "rbxassetid://121365293763640",
 "prop_campfire_1": "rbxassetid://99563391441180",
 "prop_bench": "rbxassetid://129129858908328",
-"fx_dirtpatch": "rbxassetid://120369476567253"
+"fx_dirtpatch": "rbxassetid://120369476567253",
+"tile_plaza_x4": "rbxassetid://90180038432349",
+"tile_grass_x4": "rbxassetid://78925624438504",
+"tile_cobble_a_x4": "rbxassetid://114920975398534",
+"tile_grass_rich_x4": "rbxassetid://85779494599867",
+"tile_cobble_b_x4": "rbxassetid://95416400790795"
 }

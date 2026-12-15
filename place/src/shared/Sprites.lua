@@ -3033,6 +3033,31 @@ return {
 		size = {2, 6},
 		id = "rbxassetid://99185105584503",
 	},
+	tile_grass_rich_x4 = {
+		ppu = 16,
+		size = {128, 128},
+		id = "rbxassetid://85779494599867",
+	},
+	tile_cobble_a_x4 = {
+		ppu = 16,
+		size = {128, 128},
+		id = "rbxassetid://114920975398534",
+	},
+	tile_cobble_b_x4 = {
+		ppu = 16,
+		size = {128, 128},
+		id = "rbxassetid://95416400790795",
+	},
+	tile_plaza_x4 = {
+		ppu = 16,
+		size = {128, 128},
+		id = "rbxassetid://90180038432349",
+	},
+	tile_grass_x4 = {
+		ppu = 16,
+		size = {128, 128},
+		id = "rbxassetid://78925624438504",
+	},
 	tile_plaster = {
 		ppu = 16,
 		size = {32, 32},

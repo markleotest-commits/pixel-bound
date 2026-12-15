@@ -1,0 +1,250 @@
+{
+ "tile_cobble_a": {
+  "file": "custom/tile_cobble_a.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_cobble_b": {
+  "file": "custom/tile_cobble_b.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_flag_warm": {
+  "file": "custom/tile_flag_warm.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_dirt_path": {
+  "file": "custom/tile_dirt_path.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_grass_rich": {
+  "file": "custom/tile_grass_rich.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_moss_stone": {
+  "file": "custom/tile_moss_stone.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_hay": {
+  "file": "custom/tile_hay.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "prop_cart": {
+  "file": "custom/prop_cart.png",
+  "size": [
+   48,
+   34
+  ],
+  "ppu": 16
+ },
+ "prop_bench": {
+  "file": "custom/prop_bench.png",
+  "size": [
+   24,
+   14
+  ],
+  "ppu": 16
+ },
+ "prop_lamppost": {
+  "file": "custom/prop_lamppost.png",
+  "size": [
+   12,
+   40
+  ],
+  "ppu": 16
+ },
+ "prop_haybale": {
+  "file": "custom/prop_haybale.png",
+  "size": [
+   24,
+   18
+  ],
+  "ppu": 16
+ },
+ "prop_woodpile": {
+  "file": "custom/prop_woodpile.png",
+  "size": [
+   28,
+   20
+  ],
+  "ppu": 16
+ },
+ "prop_rocks_a": {
+  "file": "custom/prop_rocks_a.png",
+  "size": [
+   20,
+   14
+  ],
+  "ppu": 16
+ },
+ "prop_rocks_b": {
+  "file": "custom/prop_rocks_b.png",
+  "size": [
+   20,
+   14
+  ],
+  "ppu": 16
+ },
+ "prop_barrel_stack": {
+  "file": "custom/prop_barrel_stack.png",
+  "size": [
+   28,
+   28
+  ],
+  "ppu": 16
+ },
+ "prop_crate_stack": {
+  "file": "custom/prop_crate_stack.png",
+  "size": [
+   28,
+   26
+  ],
+  "ppu": 16
+ },
+ "prop_flowerbed": {
+  "file": "custom/prop_flowerbed.png",
+  "size": [
+   32,
+   14
+  ],
+  "ppu": 16
+ },
+ "prop_hitching_post": {
+  "file": "custom/prop_hitching_post.png",
+  "size": [
+   30,
+   24
+  ],
+  "ppu": 16
+ },
+ "prop_banner_pole": {
+  "file": "custom/prop_banner_pole.png",
+  "size": [
+   14,
+   44
+  ],
+  "ppu": 16
+ },
+ "prop_signboard_big": {
+  "file": "custom/prop_signboard_big.png",
+  "size": [
+   30,
+   34
+  ],
+  "ppu": 16
+ },
+ "prop_trough": {
+  "file": "custom/prop_trough.png",
+  "size": [
+   30,
+   14
+  ],
+  "ppu": 16
+ },
+ "prop_tent_small": {
+  "file": "custom/prop_tent_small.png",
+  "size": [
+   40,
+   32
+  ],
+  "ppu": 16
+ },
+ "prop_campfire": {
+  "file": "custom/prop_campfire.png",
+  "size": [
+   16,
+   14
+  ],
+  "ppu": 16
+ },
+ "prop_campfire_1": {
+  "file": "custom/prop_campfire_1.png",
+  "size": [
+   16,
+   14
+  ],
+  "ppu": 16
+ },
+ "prop_scarecrow": {
+  "file": "custom/prop_scarecrow.png",
+  "size": [
+   16,
+   32
+  ],
+  "ppu": 16
+ },
+ "prop_statue": {
+  "file": "custom/prop_statue.png",
+  "size": [
+   24,
+   44
+  ],
+  "ppu": 16
+ },
+ "fx_puddle": {
+  "file": "custom/fx_puddle.png",
+  "size": [
+   24,
+   10
+  ],
+  "ppu": 16
+ },
+ "fx_leafpile": {
+  "file": "custom/fx_leafpile.png",
+  "size": [
+   16,
+   8
+  ],
+  "ppu": 16
+ },
+ "fx_dirtpatch": {
+  "file": "custom/fx_dirtpatch.png",
+  "size": [
+   32,
+   16
+  ],
+  "ppu": 16
+ },
+ "fx_grasspatch": {
+  "file": "custom/fx_grasspatch.png",
+  "size": [
+   32,
+   16
+  ],
+  "ppu": 16
+ },
+ "fx_crack": {
+  "file": "custom/fx_crack.png",
+  "size": [
+   24,
+   10
+  ],
+  "ppu": 16
+ }
+}

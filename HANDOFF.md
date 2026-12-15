@@ -90,3 +90,11 @@ Only SoulKnightRBX.rbxl is touched in Studio. `~/.claude.json` has the `Roblox_S
 - The uploaded Roblox image ids in place/assets/asset_ids.json belong to the owner's Roblox account.
 - Latest local changes: sprite cards now T=0.93 (T=1 cards were drawn under ground), flat curbs, weather (Weather.client.lua), light influence 0.75 on sprites (built, not yet pushed to Studio).
 - In flight when this was written: art agent writing converter/make_textures3.py (Albion-style ground/clutter), bug-tester agent report pending.
+
+
+## Latest pass (richer city)
+- make_textures3.py (agent): 7 ground tiles, 19 props, 5 fx; ids uploaded. Used: tile_grass_rich, tile_cobble_a/b, props/patches via the "street dressing" block in LobbyService (lamp posts, ~60 clutter, 90 ground patches, campfires, statue). tile_flag_warm looked wrong on the plaza (scale pattern), plaza still uses tile_plaza.
+- Walls, corner towers and gate structures are grouped Models tagged Building, so they fade when the camera is outside (fixes E/S gate camera occlusion).
+- Gem Trader now uses the merchant sprite (mystery sprite was 3x oversized).
+- Sprite lighting: SurfaceGui LightInfluence 0.75 on sprite cards.
+- Bug tester (partial) open items: buffers make some corner houses reachable only from 9 studs out; market stalls have no door part (fine); west stalls stand on grass beside the road; reddish strip on W road edge near (-99,13) unconfirmed.

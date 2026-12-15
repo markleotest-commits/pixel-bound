@@ -204,15 +204,15 @@ local far = part("FarGround", Vector3.new(2400, 6, 2400), CFrame.new(0, -3.3, 0)
 far.Material = Enum.Material.SmoothPlastic
 local floor = part("SolidGround", Vector3.new(E * 2, 6, E * 2), CFrame.new(0, -3.1, 0), Color3.fromRGB(86, 120, 70), 1, true)
 floor.CanQuery = true
-flat("Grass", 0, 0, E * 2, E * 2, 0, Color3.fromRGB(86, 120, 70), "tile_grass", Color3.fromRGB(196, 210, 176))
-flat("Courtyard", 0, 0, R * 2, R * 2, 0.04, Color3.fromRGB(120, 140, 90), "tile_grass", Color3.fromRGB(196, 210, 176))
+flat("Grass", 0, 0, E * 2, E * 2, 0, Color3.fromRGB(86, 120, 70), "tile_grass_rich", Color3.fromRGB(205, 215, 190))
+flat("Courtyard", 0, 0, R * 2, R * 2, 0.04, Color3.fromRGB(120, 140, 90), "tile_grass_rich", Color3.fromRGB(205, 215, 190))
 local rw, rr = L.roadW, L.ring
-flat("RoadNS", 0, 0, rw, R * 2, 0.09, Color3.fromRGB(128, 126, 120), "tile_cobble")
-flat("RoadEW", 0, 0, R * 2, rw, 0.10, Color3.fromRGB(128, 126, 120), "tile_cobble")
+flat("RoadNS", 0, 0, rw, R * 2, 0.09, Color3.fromRGB(128, 126, 120), "tile_cobble_a")
+flat("RoadEW", 0, 0, R * 2, rw, 0.10, Color3.fromRGB(128, 126, 120), "tile_cobble_a")
 local rs = (rr + L.ringW / 2) * 2
 for _, s in ipairs({ -1, 1 }) do
-	flat("RingZ", 0, s * rr, rs, L.ringW, 0.07, Color3.fromRGB(128, 126, 120), "tile_cobble")
-	flat("RingX", s * rr, 0, L.ringW, rs, 0.06, Color3.fromRGB(128, 126, 120), "tile_cobble")
+	flat("RingZ", 0, s * rr, rs, L.ringW, 0.07, Color3.fromRGB(128, 126, 120), "tile_cobble_b")
+	flat("RingX", s * rr, 0, L.ringW, rs, 0.06, Color3.fromRGB(128, 126, 120), "tile_cobble_b")
 end
 flat("Plaza", 0, 0, L.plaza * 2, L.plaza * 2, 0.16, Color3.fromRGB(176, 170, 156), "tile_plaza")
 -- curbs along the main roads
@@ -260,6 +260,24 @@ local function stoneBox(name, size, cf, withTop)
 	return p
 end
 
+-- groups everything created by fn into one fading Model (so walls and towers can go see-through like buildings)
+local function grouped(name, fn)
+	local before = {}
+	for _, c in ipairs(city:GetChildren()) do
+		before[c] = true
+	end
+	fn()
+	local m = Instance.new("Model")
+	m.Name = name
+	for _, c in ipairs(city:GetChildren()) do
+		if not before[c] then
+			c.Parent = m
+		end
+	end
+	m.Parent = city
+	game:GetService("CollectionService"):AddTag(m, "Building")
+end
+
 local g, t = L.gateHalf, WALL_T / 2
 -- straight wall runs (along x or z), with battlements on both faces
 local function wallRun(name, x0, z0, x1, z1)
@@ -268,10 +286,12 @@ local function wallRun(name, x0, z0, x1, z1)
 		return
 	end
 	local cx, cz = (x0 + x1) / 2, (z0 + z1) / 2
-	stoneBox(name, Vector3.new(w, WALL_H, d), CFrame.new(cx, WALL_H / 2, cz))
-	local alongX = w > d
-	local cf = CFrame.new(cx, WALL_H, cz) * (alongX and CFrame.new() or CFrame.Angles(0, math.pi / 2, 0))
-	crenel(city, cf, alongX and w or d, 0, alongX and d / 2 + 0.1 or w / 2 + 0.1, { 1, -1 })
+	grouped(name, function()
+		stoneBox(name, Vector3.new(w, WALL_H, d), CFrame.new(cx, WALL_H / 2, cz))
+		local alongX = w > d
+		local cf = CFrame.new(cx, WALL_H, cz) * (alongX and CFrame.new() or CFrame.Angles(0, math.pi / 2, 0))
+		crenel(city, cf, alongX and w or d, 0, alongX and d / 2 + 0.1 or w / 2 + 0.1, { 1, -1 })
+	end)
 end
 wallRun("WallN1", -R - t, -R - t, -g - 14, -R + t)
 wallRun("WallN2", g + 14, -R - t, R + t, -R + t)
@@ -298,9 +318,11 @@ buffer(CFrame.new(R - t - B / 2, 8, (R + gb) / 2), Vector3.new(B, 16, R - gb))
 for _, sx in ipairs({ -1, 1 }) do
 	for _, sz2 in ipairs({ -1, 1 }) do
 		local c = CFrame.new(sx * R, 0, sz2 * R)
-		stoneBox("CornerTower", Vector3.new(16, 26, 16), c * CFrame.new(0, 13, 0))
-		crenel(city, c * CFrame.new(0, 26, 0), 16, 0, 8.1, { 1, -1 })
-		crenel(city, c * CFrame.new(0, 26, 0) * CFrame.Angles(0, math.pi / 2, 0), 16, 0, 8.1, { 1, -1 })
+		grouped("CornerTowerGroup", function()
+			stoneBox("CornerTower", Vector3.new(16, 26, 16), c * CFrame.new(0, 13, 0))
+			crenel(city, c * CFrame.new(0, 26, 0), 16, 0, 8.1, { 1, -1 })
+			crenel(city, c * CFrame.new(0, 26, 0) * CFrame.Angles(0, math.pi / 2, 0), 16, 0, 8.1, { 1, -1 })
+		end)
 		buffer(c * CFrame.new(-sx * 5, 8, -sz2 * 5), Vector3.new(26, 16, 26))
 	end
 end
@@ -314,6 +336,7 @@ local pw, ph = sz("gate_portcullis")
 for _, gate in ipairs(L.gates) do
 	local f = GATE_FRAME[gate.side]
 	local TH = 34
+	grouped("GateStruct_" .. gate.side, function()
 	for _, sx in ipairs({ -1, 1 }) do
 		local tc = f * CFrame.new(sx * (g + 7), 0, 0)
 		stoneBox("GateTower", Vector3.new(14, TH, 14), tc * CFrame.new(0, TH / 2, 0))
@@ -358,6 +381,7 @@ for _, gate in ipairs(L.gates) do
 	tl.Text = gate.name
 	tl.Parent = bb
 
+	end)
 	-- trigger pad just inside the gate
 	local padCF = f * CFrame.new(0, 0.3, 16)
 	local pad = part("Gate_" .. gate.side, Vector3.new(14, 0.3, 8), padCF, gate.open and Color3.fromRGB(110, 70, 220) or Color3.fromRGB(90, 90, 100), 0.4, false)
@@ -691,6 +715,88 @@ do
 		end
 	end
 	print("filler houses:", made)
+end
+
+-- street dressing: lamp posts, clutter, ground patches, so no corner of the city is empty
+do
+	local rf = Random.new(77)
+	local function free(x, z, r)
+		for _, q in ipairs(placed) do
+			if x + r > q[1] and x - r < q[2] and z + r > q[3] and z - r < q[4] and not (q[5] and q[5] >= 1) then
+				return false
+			end
+		end
+		return true
+	end
+	local function freeAnywhere(x, z, r)
+		for _, q in ipairs(placed) do
+			if x + r > q[1] and x - r < q[2] and z + r > q[3] and z - r < q[4] then
+				return false
+			end
+		end
+		return true
+	end
+	-- lamp posts along both main roads
+	for t = -132, 132, 24 do
+		if math.abs(t) > 56 then
+			for _, sd in ipairs({ -15.5, 15.5 }) do
+				for _, pos in ipairs({ Vector3.new(sd, 0, t), Vector3.new(t, 0, sd) }) do
+					local card, w = sprite("prop_lamppost", pos.X, pos.Z)
+					shadow(pos.X, pos.Z + 0.5, w * 0.8)
+				end
+			end
+		end
+	end
+	-- ground patches (flat decals) first, they sit under everything
+	local patches = { "fx_dirtpatch", "fx_grasspatch", "fx_puddle", "fx_crack", "fx_leafpile" }
+	for i = 1, 90 do
+		local x, z = rf:NextNumber(-112, 112), rf:NextNumber(-112, 112)
+		if freeAnywhere(x, z, 6) then
+			local name = patches[rf:NextInteger(1, #patches)]
+			local image, sp = RoomBuilder.imageOf(name)
+			if image then
+				local w = (sp and sp.size and sp.size[1] or 24) * PX * 1.6
+				local h = (sp and sp.size and sp.size[2] or 10) * PX * 1.6
+				local pt = part("Patch", Vector3.new(w, 0.02, h), CFrame.new(x, 0.12, z) * CFrame.Angles(0, Config.CAM_YAW, 0), Color3.new(1, 1, 1), 1, false)
+				pt.CanQuery = false
+				cardGui(pt, Enum.NormalId.Top, image)
+			end
+		end
+	end
+	-- clutter between the buildings
+	local clutter = {
+		{ "prop_cart", 9 }, { "prop_bench", 6 }, { "prop_haybale", 6 }, { "prop_rocks_a", 5 }, { "prop_rocks_b", 5 }, { "prop_flowerbed", 7 },
+		{ "prop_woodpile", 6 }, { "prop_crate_stack", 6 }, { "prop_barrel_stack", 6 }, { "prop_trough", 6 }, { "prop_scarecrow", 5 }, { "prop_tent_small", 9 },
+		{ "prop_signboard_big", 6 }, { "prop_hitching_post", 7 }, { "prop_banner_pole", 4 },
+	}
+	local made = 0
+	for i = 1, 400 do
+		if made >= 60 then
+			break
+		end
+		local c = clutter[rf:NextInteger(1, #clutter)]
+		local x, z = rf:NextNumber(-112, 112), rf:NextNumber(-112, 112)
+		if freeAnywhere(x, z, c[2] / 2 + 2) then
+			local card, w = sprite(c[1], x, z)
+			shadow(x, z + 0.5, w)
+			local bs = c[2]
+			local bl = part("Blocker", Vector3.new(bs * 0.8, 10, bs * 0.8), CFrame.new(x, 5, z), nil, 1, true)
+			bl.CanQuery = false
+			table.insert(placed, { x - bs / 2, x + bs / 2, z - bs / 2, z + bs / 2, 0 })
+			made += 1
+		end
+	end
+	-- campfires with animated flame, statue and a banner pair on the plaza
+	for _, cf in ipairs({ { -40, 62 }, { 96, 60 }, { 100, -70 } }) do
+		if freeAnywhere(cf[1], cf[2], 5) then
+			local card, w = sprite("prop_campfire", cf[1], cf[2], "prop_campfire_1")
+			shadow(cf[1], cf[2] + 0.5, w)
+			table.insert(placed, { cf[1] - 4, cf[1] + 4, cf[2] - 4, cf[2] + 4, 0 })
+		end
+	end
+	local st = sprite("prop_statue", 0, -34)
+	shadow(0, -33.5, 8)
+	print("street dressing:", made)
 end
 
 -- forest ring outside the walls

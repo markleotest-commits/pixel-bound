@@ -3358,4 +3358,159 @@ return {
 		size = {22, 39},
 		id = "rbxassetid://108927262467205",
 	},
+	tile_cobble_a = {
+		ppu = 16,
+		size = {32, 32},
+		id = "rbxassetid://102223610326807",
+	},
+	tile_cobble_b = {
+		ppu = 16,
+		size = {32, 32},
+		id = "rbxassetid://122312671538306",
+	},
+	tile_flag_warm = {
+		ppu = 16,
+		size = {32, 32},
+		id = "rbxassetid://137286143523837",
+	},
+	tile_dirt_path = {
+		ppu = 16,
+		size = {32, 32},
+		id = "rbxassetid://129011628053753",
+	},
+	tile_grass_rich = {
+		ppu = 16,
+		size = {32, 32},
+		id = "rbxassetid://104206110111725",
+	},
+	tile_moss_stone = {
+		ppu = 16,
+		size = {32, 32},
+		id = "rbxassetid://121365293763640",
+	},
+	tile_hay = {
+		ppu = 16,
+		size = {32, 32},
+		id = "rbxassetid://78199362815203",
+	},
+	prop_cart = {
+		ppu = 16,
+		size = {48, 34},
+		id = "rbxassetid://122950182131232",
+	},
+	prop_bench = {
+		ppu = 16,
+		size = {24, 14},
+		id = "rbxassetid://129129858908328",
+	},
+	prop_lamppost = {
+		ppu = 16,
+		size = {12, 40},
+		id = "rbxassetid://127836531208162",
+	},
+	prop_haybale = {
+		ppu = 16,
+		size = {24, 18},
+		id = "rbxassetid://94847866662636",
+	},
+	prop_woodpile = {
+		ppu = 16,
+		size = {28, 20},
+		id = "rbxassetid://133843737944579",
+	},
+	prop_rocks_a = {
+		ppu = 16,
+		size = {20, 14},
+		id = "rbxassetid://80436105012776",
+	},
+	prop_rocks_b = {
+		ppu = 16,
+		size = {20, 14},
+		id = "rbxassetid://100793870964437",
+	},
+	prop_barrel_stack = {
+		ppu = 16,
+		size = {28, 28},
+		id = "rbxassetid://115360459374180",
+	},
+	prop_crate_stack = {
+		ppu = 16,
+		size = {28, 26},
+		id = "rbxassetid://80469340890496",
+	},
+	prop_flowerbed = {
+		ppu = 16,
+		size = {32, 14},
+		id = "rbxassetid://103297090993753",
+	},
+	prop_hitching_post = {
+		ppu = 16,
+		size = {30, 24},
+		id = "rbxassetid://126366584081625",
+	},
+	prop_banner_pole = {
+		ppu = 16,
+		size = {14, 44},
+		id = "rbxassetid://78694620640266",
+	},
+	prop_signboard_big = {
+		ppu = 16,
+		size = {30, 34},
+		id = "rbxassetid://93125934711681",
+	},
+	prop_trough = {
+		ppu = 16,
+		size = {30, 14},
+		id = "rbxassetid://91994384670923",
+	},
+	prop_tent_small = {
+		ppu = 16,
+		size = {40, 32},
+		id = "rbxassetid://102969248399101",
+	},
+	prop_campfire = {
+		ppu = 16,
+		size = {16, 14},
+		id = "rbxassetid://127227587704233",
+	},
+	prop_campfire_1 = {
+		ppu = 16,
+		size = {16, 14},
+		id = "rbxassetid://99563391441180",
+	},
+	prop_scarecrow = {
+		ppu = 16,
+		size = {16, 32},
+		id = "rbxassetid://71300247710862",
+	},
+	prop_statue = {
+		ppu = 16,
+		size = {24, 44},
+		id = "rbxassetid://105540728424450",
+	},
+	fx_puddle = {
+		ppu = 16,
+		size = {24, 10},
+		id = "rbxassetid://124663693139166",
+	},
+	fx_leafpile = {
+		ppu = 16,
+		size = {16, 8},
+		id = "rbxassetid://85844360991604",
+	},
+	fx_dirtpatch = {
+		ppu = 16,
+		size = {32, 16},
+		id = "rbxassetid://120369476567253",
+	},
+	fx_grasspatch = {
+		ppu = 16,
+		size = {32, 16},
+		id = "rbxassetid://119145444588389",
+	},
+	fx_crack = {
+		ppu = 16,
+		size = {24, 10},
+		id = "rbxassetid://132673179199470",
+	},
 }

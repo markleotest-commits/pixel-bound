@@ -49,7 +49,7 @@ return {
 		{ x = 66, z = -15, face = "S", cloth = "red", goods = { "goods_fruit", "goods_bread" }, key = "merchant", name = "Grocer", say = "Fresh fruit and bread. The market opens soon." },
 		{ x = 90, z = -15, face = "S", cloth = "purple", goods = { "goods_potions", "goods_books" }, key = "mage", name = "Alchemist", say = "Potions for every ailment. Soon." },
 		{ x = 66, z = 15, face = "N", cloth = "green", goods = { "goods_weapons", "goods_armor" }, key = "trainer", name = "Armorer", say = "Steel for the road ahead. Soon." },
-		{ x = 90, z = 15, face = "N", cloth = "blue", goods = { "goods_gems", "goods_chest" }, key = "mystery", name = "Gem Trader", say = "Shiny things, honest prices. Mostly." },
+		{ x = 90, z = 15, face = "N", cloth = "blue", goods = { "goods_gems", "goods_chest" }, key = "merchant", name = "Gem Trader", say = "Shiny things, honest prices. Mostly." },
 		{ x = -62, z = -15, face = "S", cloth = "yellow", goods = { "goods_fish", "goods_sacks" }, key = "cooker", name = "Fishmonger", say = "Caught this morning. Probably." },
 		{ x = -62, z = 15, face = "N", cloth = "plain_brown", goods = { "goods_anvil", "goods_lantern" }, key = "v12", name = "Tinker", say = "Odds and ends for the road." },
 	},

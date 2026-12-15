@@ -1,0 +1,362 @@
+{
+ "hero_idle": {
+  "file": "custom/hero_idle.png",
+  "size": [
+   34,
+   38
+  ],
+  "ppu": 16
+ },
+ "hero_walk1": {
+  "file": "custom/hero_walk1.png",
+  "size": [
+   34,
+   38
+  ],
+  "ppu": 16
+ },
+ "hero_walk2": {
+  "file": "custom/hero_walk2.png",
+  "size": [
+   34,
+   38
+  ],
+  "ppu": 16
+ },
+ "npcx_smith_0": {
+  "file": "custom/npcx_smith_0.png",
+  "size": [
+   30,
+   26
+  ],
+  "ppu": 16
+ },
+ "npcx_smith_1": {
+  "file": "custom/npcx_smith_1.png",
+  "size": [
+   30,
+   26
+  ],
+  "ppu": 16
+ },
+ "npcx_mount_0": {
+  "file": "custom/npcx_mount_0.png",
+  "size": [
+   33,
+   34
+  ],
+  "ppu": 16
+ },
+ "npcx_mount_1": {
+  "file": "custom/npcx_mount_1.png",
+  "size": [
+   33,
+   34
+  ],
+  "ppu": 16
+ },
+ "npcx_postman_0": {
+  "file": "custom/npcx_postman_0.png",
+  "size": [
+   27,
+   26
+  ],
+  "ppu": 16
+ },
+ "npcx_postman_1": {
+  "file": "custom/npcx_postman_1.png",
+  "size": [
+   27,
+   26
+  ],
+  "ppu": 16
+ },
+ "npcx_cooker_0": {
+  "file": "custom/npcx_cooker_0.png",
+  "size": [
+   25,
+   34
+  ],
+  "ppu": 16
+ },
+ "npcx_cooker_1": {
+  "file": "custom/npcx_cooker_1.png",
+  "size": [
+   25,
+   34
+  ],
+  "ppu": 16
+ },
+ "npcx_hostess_0": {
+  "file": "custom/npcx_hostess_0.png",
+  "size": [
+   21,
+   26
+  ],
+  "ppu": 16
+ },
+ "npcx_hostess_1": {
+  "file": "custom/npcx_hostess_1.png",
+  "size": [
+   21,
+   26
+  ],
+  "ppu": 16
+ },
+ "npcx_guard_0": {
+  "file": "custom/npcx_guard_0.png",
+  "size": [
+   20,
+   29
+  ],
+  "ppu": 16
+ },
+ "npcx_guard_1": {
+  "file": "custom/npcx_guard_1.png",
+  "size": [
+   20,
+   29
+  ],
+  "ppu": 16
+ },
+ "npcx_explorer_0": {
+  "file": "custom/npcx_explorer_0.png",
+  "size": [
+   30,
+   30
+  ],
+  "ppu": 16
+ },
+ "npcx_explorer_1": {
+  "file": "custom/npcx_explorer_1.png",
+  "size": [
+   30,
+   30
+  ],
+  "ppu": 16
+ },
+ "npcx_trainer_0": {
+  "file": "custom/npcx_trainer_0.png",
+  "size": [
+   26,
+   27
+  ],
+  "ppu": 16
+ },
+ "npcx_trainer_1": {
+  "file": "custom/npcx_trainer_1.png",
+  "size": [
+   26,
+   27
+  ],
+  "ppu": 16
+ },
+ "npcx_merchant_0": {
+  "file": "custom/npcx_merchant_0.png",
+  "size": [
+   29,
+   32
+  ],
+  "ppu": 16
+ },
+ "npcx_merchant_1": {
+  "file": "custom/npcx_merchant_1.png",
+  "size": [
+   29,
+   32
+  ],
+  "ppu": 16
+ },
+ "npcx_mage_0": {
+  "file": "custom/npcx_mage_0.png",
+  "size": [
+   24,
+   30
+  ],
+  "ppu": 16
+ },
+ "npcx_mage_1": {
+  "file": "custom/npcx_mage_1.png",
+  "size": [
+   24,
+   30
+  ],
+  "ppu": 16
+ },
+ "npcx_mystery_0": {
+  "file": "custom/npcx_mystery_0.png",
+  "size": [
+   43,
+   80
+  ],
+  "ppu": 16
+ },
+ "npcx_mystery_1": {
+  "file": "custom/npcx_mystery_1.png",
+  "size": [
+   43,
+   80
+  ],
+  "ppu": 16
+ },
+ "npcx_tutor_0": {
+  "file": "custom/npcx_tutor_0.png",
+  "size": [
+   25,
+   29
+  ],
+  "ppu": 16
+ },
+ "npcx_tutor_1": {
+  "file": "custom/npcx_tutor_1.png",
+  "size": [
+   25,
+   29
+  ],
+  "ppu": 16
+ },
+ "npcx_doctor_0": {
+  "file": "custom/npcx_doctor_0.png",
+  "size": [
+   20,
+   29
+  ],
+  "ppu": 16
+ },
+ "npcx_doctor_1": {
+  "file": "custom/npcx_doctor_1.png",
+  "size": [
+   20,
+   29
+  ],
+  "ppu": 16
+ },
+ "npcx_waiter_0": {
+  "file": "custom/npcx_waiter_0.png",
+  "size": [
+   22,
+   31
+  ],
+  "ppu": 16
+ },
+ "npcx_waiter_1": {
+  "file": "custom/npcx_waiter_1.png",
+  "size": [
+   22,
+   31
+  ],
+  "ppu": 16
+ },
+ "npcx_v03_0": {
+  "file": "custom/npcx_v03_0.png",
+  "size": [
+   23,
+   24
+  ],
+  "ppu": 16
+ },
+ "npcx_v03_1": {
+  "file": "custom/npcx_v03_1.png",
+  "size": [
+   23,
+   24
+  ],
+  "ppu": 16
+ },
+ "npcx_v04_0": {
+  "file": "custom/npcx_v04_0.png",
+  "size": [
+   21,
+   27
+  ],
+  "ppu": 16
+ },
+ "npcx_v04_1": {
+  "file": "custom/npcx_v04_1.png",
+  "size": [
+   21,
+   27
+  ],
+  "ppu": 16
+ },
+ "npcx_v06_0": {
+  "file": "custom/npcx_v06_0.png",
+  "size": [
+   24,
+   25
+  ],
+  "ppu": 16
+ },
+ "npcx_v06_1": {
+  "file": "custom/npcx_v06_1.png",
+  "size": [
+   24,
+   25
+  ],
+  "ppu": 16
+ },
+ "npcx_v07_0": {
+  "file": "custom/npcx_v07_0.png",
+  "size": [
+   25,
+   31
+  ],
+  "ppu": 16
+ },
+ "npcx_v07_1": {
+  "file": "custom/npcx_v07_1.png",
+  "size": [
+   25,
+   31
+  ],
+  "ppu": 16
+ },
+ "npcx_v09_0": {
+  "file": "custom/npcx_v09_0.png",
+  "size": [
+   20,
+   25
+  ],
+  "ppu": 16
+ },
+ "npcx_v09_1": {
+  "file": "custom/npcx_v09_1.png",
+  "size": [
+   20,
+   25
+  ],
+  "ppu": 16
+ },
+ "npcx_v12_0": {
+  "file": "custom/npcx_v12_0.png",
+  "size": [
+   20,
+   25
+  ],
+  "ppu": 16
+ },
+ "npcx_v12_1": {
+  "file": "custom/npcx_v12_1.png",
+  "size": [
+   20,
+   25
+  ],
+  "ppu": 16
+ },
+ "npcx_v13_0": {
+  "file": "custom/npcx_v13_0.png",
+  "size": [
+   19,
+   23
+  ],
+  "ppu": 16
+ },
+ "npcx_v13_1": {
+  "file": "custom/npcx_v13_1.png",
+  "size": [
+   19,
+   23
+  ],
+  "ppu": 16
+ }
+}

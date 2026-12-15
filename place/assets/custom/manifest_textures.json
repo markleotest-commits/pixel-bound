@@ -1,0 +1,58 @@
+{
+ "tile_plaster": {
+  "file": "custom/tile_plaster.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_roof_red": {
+  "file": "custom/tile_roof_red.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_roof_blue": {
+  "file": "custom/tile_roof_blue.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_roof_teal": {
+  "file": "custom/tile_roof_teal.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_roof_grey": {
+  "file": "custom/tile_roof_grey.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_roof_thatch": {
+  "file": "custom/tile_roof_thatch.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_water": {
+  "file": "custom/tile_water.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ }
+}

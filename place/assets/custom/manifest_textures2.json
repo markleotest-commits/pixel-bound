@@ -1,0 +1,466 @@
+{
+ "wall_plaster": {
+  "file": "custom/wall_plaster.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "wall_timber": {
+  "file": "custom/wall_timber.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "wall_brick": {
+  "file": "custom/wall_brick.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "wall_block": {
+  "file": "custom/wall_block.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "wall_plank": {
+  "file": "custom/wall_plank.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "roof_red": {
+  "file": "custom/roof_red.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "roof_blue": {
+  "file": "custom/roof_blue.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "roof_teal": {
+  "file": "custom/roof_teal.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "roof_grey": {
+  "file": "custom/roof_grey.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "roof_thatch": {
+  "file": "custom/roof_thatch.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "cloth_red": {
+  "file": "custom/cloth_red.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "cloth_blue": {
+  "file": "custom/cloth_blue.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "cloth_green": {
+  "file": "custom/cloth_green.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "cloth_purple": {
+  "file": "custom/cloth_purple.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "cloth_yellow": {
+  "file": "custom/cloth_yellow.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "cloth_plain_brown": {
+  "file": "custom/cloth_plain_brown.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "wood_counter": {
+  "file": "custom/wood_counter.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "wood_light": {
+  "file": "custom/wood_light.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "gable_plaster": {
+  "file": "custom/gable_plaster.png",
+  "size": [
+   64,
+   32
+  ],
+  "ppu": 16
+ },
+ "gable_stone": {
+  "file": "custom/gable_stone.png",
+  "size": [
+   64,
+   32
+  ],
+  "ppu": 16
+ },
+ "gable_wood": {
+  "file": "custom/gable_wood.png",
+  "size": [
+   64,
+   32
+  ],
+  "ppu": 16
+ },
+ "door_wood": {
+  "file": "custom/door_wood.png",
+  "size": [
+   22,
+   44
+  ],
+  "ppu": 16
+ },
+ "door_double": {
+  "file": "custom/door_double.png",
+  "size": [
+   40,
+   48
+  ],
+  "ppu": 16
+ },
+ "door_barn": {
+  "file": "custom/door_barn.png",
+  "size": [
+   40,
+   40
+  ],
+  "ppu": 16
+ },
+ "win_shutter": {
+  "file": "custom/win_shutter.png",
+  "size": [
+   14,
+   18
+  ],
+  "ppu": 16
+ },
+ "win_lit": {
+  "file": "custom/win_lit.png",
+  "size": [
+   14,
+   18
+  ],
+  "ppu": 16
+ },
+ "win_arch": {
+  "file": "custom/win_arch.png",
+  "size": [
+   12,
+   22
+  ],
+  "ppu": 16
+ },
+ "sign_board": {
+  "file": "custom/sign_board.png",
+  "size": [
+   36,
+   14
+  ],
+  "ppu": 16
+ },
+ "sign_anvil": {
+  "file": "custom/sign_anvil.png",
+  "size": [
+   16,
+   16
+  ],
+  "ppu": 16
+ },
+ "sign_mug": {
+  "file": "custom/sign_mug.png",
+  "size": [
+   16,
+   16
+  ],
+  "ppu": 16
+ },
+ "sign_coin": {
+  "file": "custom/sign_coin.png",
+  "size": [
+   16,
+   16
+  ],
+  "ppu": 16
+ },
+ "sign_book": {
+  "file": "custom/sign_book.png",
+  "size": [
+   16,
+   16
+  ],
+  "ppu": 16
+ },
+ "sign_horseshoe": {
+  "file": "custom/sign_horseshoe.png",
+  "size": [
+   16,
+   16
+  ],
+  "ppu": 16
+ },
+ "sign_bed": {
+  "file": "custom/sign_bed.png",
+  "size": [
+   16,
+   16
+  ],
+  "ppu": 16
+ },
+ "cloth_edge": {
+  "file": "custom/cloth_edge.png",
+  "size": [
+   32,
+   10
+  ],
+  "ppu": 16
+ },
+ "post_wood": {
+  "file": "custom/post_wood.png",
+  "size": [
+   6,
+   40
+  ],
+  "ppu": 16
+ },
+ "wall_crenel": {
+  "file": "custom/wall_crenel.png",
+  "size": [
+   32,
+   14
+  ],
+  "ppu": 16
+ },
+ "gate_portcullis": {
+  "file": "custom/gate_portcullis.png",
+  "size": [
+   96,
+   28
+  ],
+  "ppu": 16
+ },
+ "road_edge": {
+  "file": "custom/road_edge.png",
+  "size": [
+   32,
+   8
+  ],
+  "ppu": 16
+ },
+ "goods_sacks": {
+  "file": "custom/goods_sacks.png",
+  "size": [
+   28,
+   21
+  ],
+  "ppu": 16
+ },
+ "goods_crates": {
+  "file": "custom/goods_crates.png",
+  "size": [
+   28,
+   26
+  ],
+  "ppu": 16
+ },
+ "goods_fruit": {
+  "file": "custom/goods_fruit.png",
+  "size": [
+   20,
+   16
+  ],
+  "ppu": 16
+ },
+ "goods_potions": {
+  "file": "custom/goods_potions.png",
+  "size": [
+   24,
+   18
+  ],
+  "ppu": 16
+ },
+ "goods_weapons": {
+  "file": "custom/goods_weapons.png",
+  "size": [
+   30,
+   30
+  ],
+  "ppu": 16
+ },
+ "goods_armor": {
+  "file": "custom/goods_armor.png",
+  "size": [
+   22,
+   34
+  ],
+  "ppu": 16
+ },
+ "goods_bread": {
+  "file": "custom/goods_bread.png",
+  "size": [
+   20,
+   14
+  ],
+  "ppu": 16
+ },
+ "goods_fish": {
+  "file": "custom/goods_fish.png",
+  "size": [
+   22,
+   14
+  ],
+  "ppu": 16
+ },
+ "goods_books": {
+  "file": "custom/goods_books.png",
+  "size": [
+   22,
+   15
+  ],
+  "ppu": 16
+ },
+ "goods_anvil": {
+  "file": "custom/goods_anvil.png",
+  "size": [
+   22,
+   18
+  ],
+  "ppu": 16
+ },
+ "goods_barrels": {
+  "file": "custom/goods_barrels.png",
+  "size": [
+   30,
+   28
+  ],
+  "ppu": 16
+ },
+ "goods_lantern": {
+  "file": "custom/goods_lantern.png",
+  "size": [
+   10,
+   18
+  ],
+  "ppu": 16
+ },
+ "goods_chest": {
+  "file": "custom/goods_chest.png",
+  "size": [
+   26,
+   20
+  ],
+  "ppu": 16
+ },
+ "goods_coins": {
+  "file": "custom/goods_coins.png",
+  "size": [
+   20,
+   12
+  ],
+  "ppu": 16
+ },
+ "goods_cloth": {
+  "file": "custom/goods_cloth.png",
+  "size": [
+   24,
+   18
+  ],
+  "ppu": 16
+ },
+ "goods_skull": {
+  "file": "custom/goods_skull.png",
+  "size": [
+   16,
+   14
+  ],
+  "ppu": 16
+ },
+ "goods_gems": {
+  "file": "custom/goods_gems.png",
+  "size": [
+   18,
+   16
+  ],
+  "ppu": 16
+ },
+ "prop_brazier_fire_0": {
+  "file": "custom/prop_brazier_fire_0.png",
+  "size": [
+   22,
+   40
+  ],
+  "ppu": 16
+ },
+ "prop_brazier_fire_1": {
+  "file": "custom/prop_brazier_fire_1.png",
+  "size": [
+   22,
+   39
+  ],
+  "ppu": 16
+ }
+}

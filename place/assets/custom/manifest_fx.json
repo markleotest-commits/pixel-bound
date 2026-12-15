@@ -1,0 +1,42 @@
+{
+ "fx_fog": {
+  "file": "custom/fx_fog.png",
+  "size": [
+   48,
+   20
+  ],
+  "ppu": 16
+ },
+ "fx_smoke": {
+  "file": "custom/fx_smoke.png",
+  "size": [
+   24,
+   24
+  ],
+  "ppu": 16
+ },
+ "fx_leaf": {
+  "file": "custom/fx_leaf.png",
+  "size": [
+   4,
+   4
+  ],
+  "ppu": 16
+ },
+ "fx_mote": {
+  "file": "custom/fx_mote.png",
+  "size": [
+   2,
+   2
+  ],
+  "ppu": 16
+ },
+ "fx_rain": {
+  "file": "custom/fx_rain.png",
+  "size": [
+   2,
+   6
+  ],
+  "ppu": 16
+ }
+}

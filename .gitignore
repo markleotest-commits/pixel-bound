@@ -1,0 +1,8 @@
+tools/
+*.rbxl.lock
+place/.cache/
+__pycache__/
+*.log
+place/assets/sprites/
+place/assets/custom/npcx_*
+SoulKnightRBX.rbxl.lock

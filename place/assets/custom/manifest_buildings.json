@@ -1,0 +1,242 @@
+{
+ "bld_house_small": {
+  "file": "custom/bld_house_small.png",
+  "size": [
+   72,
+   76
+  ],
+  "ppu": 16
+ },
+ "bld_house_med": {
+  "file": "custom/bld_house_med.png",
+  "size": [
+   96,
+   92
+  ],
+  "ppu": 16
+ },
+ "bld_house_large": {
+  "file": "custom/bld_house_large.png",
+  "size": [
+   128,
+   112
+  ],
+  "ppu": 16
+ },
+ "bld_shop": {
+  "file": "custom/bld_shop.png",
+  "size": [
+   96,
+   83
+  ],
+  "ppu": 16
+ },
+ "bld_smithy": {
+  "file": "custom/bld_smithy.png",
+  "size": [
+   104,
+   92
+  ],
+  "ppu": 16
+ },
+ "bld_inn": {
+  "file": "custom/bld_inn.png",
+  "size": [
+   112,
+   100
+  ],
+  "ppu": 16
+ },
+ "bld_stable": {
+  "file": "custom/bld_stable.png",
+  "size": [
+   120,
+   87
+  ],
+  "ppu": 16
+ },
+ "bld_townhall": {
+  "file": "custom/bld_townhall.png",
+  "size": [
+   176,
+   140
+  ],
+  "ppu": 16
+ },
+ "bld_bank": {
+  "file": "custom/bld_bank.png",
+  "size": [
+   112,
+   101
+  ],
+  "ppu": 16
+ },
+ "bld_library": {
+  "file": "custom/bld_library.png",
+  "size": [
+   104,
+   100
+  ],
+  "ppu": 16
+ },
+ "bld_gatehouse": {
+  "file": "custom/bld_gatehouse.png",
+  "size": [
+   92,
+   138
+  ],
+  "ppu": 16
+ },
+ "prop_brazier_blue_0": {
+  "file": "custom/prop_brazier_blue_0.png",
+  "size": [
+   22,
+   40
+  ],
+  "ppu": 16
+ },
+ "prop_brazier_blue_1": {
+  "file": "custom/prop_brazier_blue_1.png",
+  "size": [
+   22,
+   39
+  ],
+  "ppu": 16
+ },
+ "prop_banner": {
+  "file": "custom/prop_banner.png",
+  "size": [
+   17,
+   52
+  ],
+  "ppu": 16
+ },
+ "prop_stall_a": {
+  "file": "custom/prop_stall_a.png",
+  "size": [
+   68,
+   59
+  ],
+  "ppu": 16
+ },
+ "prop_stall_b": {
+  "file": "custom/prop_stall_b.png",
+  "size": [
+   68,
+   59
+  ],
+  "ppu": 16
+ },
+ "prop_crate": {
+  "file": "custom/prop_crate.png",
+  "size": [
+   22,
+   22
+  ],
+  "ppu": 16
+ },
+ "prop_barrel": {
+  "file": "custom/prop_barrel.png",
+  "size": [
+   20,
+   26
+  ],
+  "ppu": 16
+ },
+ "prop_well": {
+  "file": "custom/prop_well.png",
+  "size": [
+   42,
+   47
+  ],
+  "ppu": 16
+ },
+ "prop_fountain": {
+  "file": "custom/prop_fountain.png",
+  "size": [
+   80,
+   58
+  ],
+  "ppu": 16
+ },
+ "prop_tree_a": {
+  "file": "custom/prop_tree_a.png",
+  "size": [
+   51,
+   67
+  ],
+  "ppu": 16
+ },
+ "prop_tree_b": {
+  "file": "custom/prop_tree_b.png",
+  "size": [
+   43,
+   63
+  ],
+  "ppu": 16
+ },
+ "prop_bush": {
+  "file": "custom/prop_bush.png",
+  "size": [
+   28,
+   19
+  ],
+  "ppu": 16
+ },
+ "prop_sign": {
+  "file": "custom/prop_sign.png",
+  "size": [
+   22,
+   33
+  ],
+  "ppu": 16
+ },
+ "tile_cobble": {
+  "file": "custom/tile_cobble.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_plaza": {
+  "file": "custom/tile_plaza.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_dirt": {
+  "file": "custom/tile_dirt.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_grass": {
+  "file": "custom/tile_grass.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_wall": {
+  "file": "custom/tile_wall.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ },
+ "tile_walltop": {
+  "file": "custom/tile_walltop.png",
+  "size": [
+   32,
+   32
+  ],
+  "ppu": 16
+ }
+}
